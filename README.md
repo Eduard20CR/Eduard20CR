@@ -22,7 +22,9 @@ Full Stack Developer from Costa Rica with about 5 years building production web,
 ## Featured projects
 
 ### [Pictures POV App](https://github.com/Eduard20CR/2026-pictures-pov-app) · in progress
-Event guests scan a QR code and upload photos with no account, and the organizer gets one moderated gallery. It runs serverless on AWS: React on S3 + CloudFront, a Spring Boot API on Lambda, Aurora Serverless v2, Cognito, and SQS-driven Lambdas for thumbnails and ZIP downloads. All infrastructure is in Terraform. The repo documents its design with functional and non-functional requirements, a C4 model and 17 ADRs.
+A photo-sharing app for events like weddings, parties and conferences. Every guest takes photos on their phone, but the organizer rarely gets them all. With Pictures POV, the organizer puts a QR code at the venue, and guests scan it and upload their photos straight from the browser, with no app and no account. The organizer then gets every photo in one gallery, where they can hide what they don't want and download everything as a ZIP.
+
+**How it's built:** serverless on AWS (React, Spring Boot on Lambda, Aurora PostgreSQL, Cognito, S3 + CloudFront), with all infrastructure in Terraform and the design documented in a C4 model and 17 ADRs.
 
 ### [CI/CD pipeline for a Python API on ECS Fargate](https://github.com/Eduard20CR/2026-python-cicd-aws-ecs)
 A FastAPI service in Docker, deployed to ECS Fargate behind an Application Load Balancer. Every push to `main` runs CodePipeline and CodeBuild, which build the image, push it to ECR and roll out the new version. VPC, ECS, ALB, ECR, the pipeline and IAM are all in Terraform, and logs go to CloudWatch.
